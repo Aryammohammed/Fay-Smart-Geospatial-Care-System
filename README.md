@@ -71,7 +71,3 @@ Fay’ provides an integrated solar‑powered smart unit offering:
 
 ---
 
-## 📂 Repository Structure
-/docs/       # Full project PDF (Fay.pdf)
-README.md    # Project documentation
-
