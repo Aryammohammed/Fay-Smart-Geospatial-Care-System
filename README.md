@@ -43,12 +43,6 @@ Fay’ provides an integrated solar‑powered smart unit offering:
 
 ---
 
-## 🏗️ Prototype
-> Add your prototype images here  
-images/fay_prototype_1.png
-images/fay_prototype_2.png
-
-Code
 
 ---
 
@@ -78,15 +72,6 @@ Code
 ---
 
 ## 📂 Repository Structure
-/images/     # Prototype photos
 /docs/       # Full project PDF (Fay.pdf)
 README.md    # Project documentation
 
-Code
-
----
-
-## 📄 Full Document
-The complete project file is available in:
-
-/docs/Fay.pdf
